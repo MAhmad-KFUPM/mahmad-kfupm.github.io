@@ -10,7 +10,7 @@ baseurl        : ""
 repository     : "MAhmad-KFUPM/mahmad-kfupm.github.io"
 
 # Site Author
-author:
+author: 
   avatar       : "profile.png"
   name         : "Dr. Muhammad Ahmad"
   pronouns     :
