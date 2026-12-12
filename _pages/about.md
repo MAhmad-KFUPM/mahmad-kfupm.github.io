@@ -1,10 +1,8 @@
 ---
+layout: single
 permalink: /
 title: "Welcome to my academic website"
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 ---
 I am Dr. Muhammad Ahmad, a Postdoctoral Research Fellow at the Interdisciplinary Research Center for Sustainable Energy Systems (IRC-SES), King Fahd University of Petroleum & Minerals (KFUPM), in Dhahran, Saudi Arabia.
 
