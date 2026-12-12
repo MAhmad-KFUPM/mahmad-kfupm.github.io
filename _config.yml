@@ -1,6 +1,6 @@
 # Basic Site Settings
 locale         : "en-US"
-site_theme     : "sunrise"
+site_theme: "default"
 title          : "Dr. Muhammad Ahmad"
 title_separator: "-"
 name           : &name "Dr. Muhammad Ahmad"
