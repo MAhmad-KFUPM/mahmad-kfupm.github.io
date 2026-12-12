@@ -5,7 +5,7 @@ title          : "Dr. Muhammad Ahmad"
 title_separator: "-"
 name           : &name "Dr. Muhammad Ahmad"
 description    : &description "Postdoctoral Research Fellow at IRC-SES, KFUPM, Saudi Arabia"
-url            : "https://mahmad-kfupm.github.io"
+url            : "https://mahmad-kfupm.github.io" 
 baseurl        : ""
 repository     : "MAhmad-KFUPM/mahmad-kfupm.github.io"
 
