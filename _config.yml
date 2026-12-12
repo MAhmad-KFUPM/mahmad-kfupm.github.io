@@ -1,16 +1,16 @@
 # Basic Site Settings
 locale         : "en-US"
-site_theme     : "air"
+site_theme     : "default"
 title          : "Dr. Muhammad Ahmad"
 title_separator: "-"
 name           : &name "Dr. Muhammad Ahmad"
 description    : &description "Postdoctoral Research Fellow at IRC-SES, KFUPM, Saudi Arabia"
-url            : "https://mahmad-kfupm.github.io" 
+url            : "https://mahmad-kfupm.github.io"
 baseurl        : ""
 repository     : "MAhmad-KFUPM/mahmad-kfupm.github.io"
 
 # Site Author
-author: 
+author:
   avatar       : "profile.png"
   name         : "Dr. Muhammad Ahmad"
   pronouns     :
@@ -18,9 +18,7 @@ author:
   location     : "Dhahran, Saudi Arabia"
   employer     : "King Fahd University of Petroleum & Minerals (KFUPM)"
   uri          :
-  email        : ""
-
-  # Academic profiles
+  email        :
   googlescholar: "https://scholar.google.com/citations?user=Sru4-xkAAAAJ&hl=en&authuser=1"
   orcid        : "https://orcid.org/0000-0002-2626-9214"
   researchgate : "https://www.researchgate.net/profile/Muhammad-Ahmad-80"
